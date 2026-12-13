@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crown &amp; Curl</title>
+<meta name="description" content="Crown &amp; Curl: hair care products matched to your curl pattern and porosity.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="#home">Crown <span>&amp; Curl</span></a>
+  <nav class="links" id="nav" aria-label="Main">
+    <a href="#home" data-page="home">Home</a>
+    <a href="#about" data-page="about">About us</a>
+    <a href="#products" data-page="products">Products</a>
+    <a href="#testimonials" data-page="testimonials">Testimonials</a>
+    <a href="#contact" data-page="contact">Contact</a>
+  </nav>
+  <button class="btn sm" id="openCart">Cart<span class="count" id="count">0</span></button>
+  <button class="btn ghost sm menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+
+<main class="wrap">
+
+<!-- HOME -->
+<div class="page" data-view="home">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Care for 3C to 4C hair</div>
+      <h1>Products chosen for your curl pattern and porosity.</h1>
+      <p class="lead">Stop guessing what your hair needs. Tell Crown &amp; Curl your pattern and how well your strands hold moisture, and see the products that suit you.</p>
+      <div class="actions"><a class="btn" href="#products">Find my products</a><a class="btn ghost" href="#about">Our story</a></div>
+    </div>
+    <div class="heroside"><img class="photo" src="images/background.jpg" alt="Woman with healthy natural curls" width="736" height="901" style="object-position:center 25%">
+      <div class="curlart" aria-label="Curl patterns we cater for" id="curlart"></div></div>
+  </div>
+
+  <section class="block">
+    <div class="eyebrow">Try it now</div>
+    <h2>What is your hair porosity?</h2>
+    <p class="lead" style="margin-top:8px">Put a clean strand in a glass of water for two to four minutes. What does it do?</p>
+    <div class="test">
+      <div class="chips" id="floatChips" role="group" aria-label="Strand test result">
+        <button class="chip" aria-pressed="false" data-float="Low">It floats on top</button>
+        <button class="chip" aria-pressed="false" data-float="Medium">It hovers in the middle</button>
+        <button class="chip" aria-pressed="false" data-float="High">It sinks quickly</button>
+      </div>
+      <div class="result" id="floatResult"><span class="note">Pick what your strand did to see what it means. Results are a guide, not a diagnosis.</span></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>How Crown &amp; Curl works</h2>
+    <div class="cols">
+      <div class="panel"><h3>1. Know your hair</h3><p>Identify your curl pattern from 3C to 4C and your porosity as low, medium or high.</p></div>
+      <div class="panel"><h3>2. Get matched</h3><p>Every product is tagged with the patterns and porosity levels it works best for.</p></div>
+      <div class="panel"><h3>3. Build a routine</h3><p>Shampoo, mask, condition, leave in and protect from heat with products that agree with each other.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div class="page" data-view="about" hidden>
+  <div class="eyebrow">About us</div>
+  <h1>Hair care that starts with education.</h1>
+  <p class="lead" style="margin-top:14px">Crown &amp; Curl was built for men and women with Afro-textured hair who are tired of products that promise a lot and suit nobody in particular. We teach first, then recommend.</p>
+  <div class="aboutrow"><img class="photo" src="images/background.jpg" alt="Customer with healthy curls" width="600" height="600">
+    <div class="cols" style="margin-top:0">
+    <div class="panel"><h3>Our mission</h3><p>Help people with African and Afro hair understand their strands, so they can care for them with confidence and keep them healthy.</p></div>
+    <div class="panel"><h3>What we believe</h3><p>No hair type is difficult. Hair is only difficult when it is given the wrong routine.</p></div>
+    <div class="panel"><h3>How we choose products</h3><p>We look at ingredients, weight and what each product does for a given curl pattern and porosity before it goes in the shop.</p></div>
+  </div></div>
+  <section class="block">
+    <h2>What we are building</h2>
+    <div class="cols">
+      <div class="panel"><h3>Hair education</h3><p>Guides to identifying hair types, spotting the causes of breakage and building simple routines.</p></div>
+      <div class="panel"><h3>The shop</h3><p>Products matched to your pattern and porosity, with delivery and pay on delivery.</p></div>
+      <div class="panel"><h3>Coming next</h3><p>An AI hair scan to analyse your hair from a photo, and salon booking for our own studio.</p></div>
+    </div>
+  </section>
+  <section class="block">
+    <h2>Know your curl pattern</h2>
+    <div class="test">
+      <div class="chips" id="aboutCurl" role="group" aria-label="Curl pattern"></div>
+      <div class="result" id="aboutCurlResult"></div>
+    </div>
+  </section>
+</div>
+
+<!-- PRODUCTS -->
+<div class="page" data-view="products" hidden>
+  <div class="eyebrow">Products</div>
+  <h1>Shop by curl pattern and porosity.</h1>
+  <div class="finder">
+    <div><span class="t" style="font-weight:700;display:block;margin-bottom:6px">Product type</span><div class="chips" id="catChips" role="group" aria-label="Product type"></div></div>
+    <div><span class="t" style="font-weight:700;display:block;margin-bottom:6px">Curl pattern</span><div class="chips" id="curlChips" role="group" aria-label="Curl pattern"></div></div>
+    <div><span class="t" style="font-weight:700;display:block;margin-bottom:6px">Porosity</span><div class="chips" id="porChips" role="group" aria-label="Porosity"></div></div>
+    <div class="advice" id="advice"></div>
+    <div class="actions"><button class="btn ghost sm" id="resetFinder">Show all products</button>
+      <label style="display:flex;align-items:center;gap:8px;margin-left:auto">Sort
+        <select id="sort" style="width:auto"><option value="fit">Best match</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div>
+  </div>
+  <p class="note" id="resultCount" style="margin-bottom:12px"></p>
+  <div class="grid" id="grid"></div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div class="page" data-view="testimonials" hidden>
+  <div class="eyebrow">Testimonials</div>
+  <h1>Hair that finally behaves.</h1>
+  <p class="lead" style="margin-top:14px">See what people with your curl pattern say. These are sample reviews until you add your own.</p>
+  <div class="chips" id="tFilter" style="margin-top:20px" role="group" aria-label="Filter by curl pattern"></div>
+  <div class="quotes" id="quotes"></div>
+  <div class="two">
+    <div>
+      <h2>Share your story</h2>
+      <p class="lead" style="margin-top:8px">Tell us how Crown &amp; Curl worked for your hair.</p>
+    </div>
+    <form class="f" id="tForm" novalidate>
+      <label for="tName">Your name<input id="tName" autocomplete="given-name"></label>
+      <label for="tCurl">Curl pattern<select id="tCurl"></select></label>
+      <label for="tText">Your experience<textarea id="tText" rows="3"></textarea></label>
+      <div class="err" id="tErr" role="alert"></div>
+      <button class="btn" type="submit">Add my testimonial</button>
+      <p class="note">Added to this page only. It is not sent or saved anywhere.</p>
+    </form>
+  </div>
+</div>
+
+<!-- CLOSING / CONTACT -->
+<div class="page" data-view="contact" hidden>
+  <div class="closing">
+    <div class="eyebrow" style="color:inherit;opacity:.8">Your next step</div>
+    <h1>Your best curls are already there.</h1>
+    <p>They need the right routine. Find products that match your pattern and porosity, or send us a question first.</p>
+    <div class="actions"><a class="btn" href="#products">Find my products</a></div>
+  </div>
+  <div class="two">
+    <div>
+      <h2>Talk to us</h2>
+      <p class="lead" style="margin-top:8px">Not sure of your curl pattern or porosity? Send a question and we will help you work it out.</p>
+      <p style="margin-top:16px"><b>Email</b> hello@crownandcurl.example<br><b>Phone</b> 0700 000 000<br><b>Delivery</b> Nationwide, free over KES 5,000</p>
+      <p class="note" style="margin-top:8px">Sample contact details. Replace them with yours.</p>
+    </div>
+    <form class="f" id="cForm" novalidate>
+      <label for="cName">Name<input id="cName" autocomplete="name"></label>
+      <label for="cEmail">Email<input id="cEmail" type="email" autocomplete="email"></label>
+      <label for="cMsg">Message<textarea id="cMsg" rows="4"></textarea></label>
+      <div class="err" id="cErr" role="alert"></div>
+      <button class="btn" type="submit">Send message</button>
+      <div class="ok" id="cOk" hidden></div>
+    </form>
+  </div>
+  <section class="block">
+    <h2>Common questions</h2>
+    <div style="margin-top:16px">
+      <details><summary>How do I know my curl pattern?</summary><p>Wash and leave your hair without product, then look at the shape of the strands. Soft S-shaped curls are 3C, defined coils are 4A, zig-zags are 4B and the tightest coils are 4C. Many people have more than one pattern.</p></details>
+      <details><summary>Can I pay on delivery?</summary><p>Yes. Choose pay on delivery or M-Pesa on delivery at checkout.</p></details>
+      <details><summary>What if a product does not suit my hair?</summary><p>Unopened items can be returned within 7 days. For opened items, send us a message and we will help you find a better match.</p></details>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer><div class="wrap">
+  <div><a href="#home">Home</a><a href="#about">About us</a><a href="#products">Products</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></div>
+  <div>Crown &amp; Curl. Sample content for a student project.</div>
+</div></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Shopping cart">
+  <div class="dh"><h2 id="drawerTitle" style="font-size:1.3rem">Your cart</h2><button class="btn ghost sm" id="closeCart">Close</button></div>
+  <div class="dbody" id="dbody"></div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
